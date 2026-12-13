@@ -3,7 +3,7 @@
   ============================================================ -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Zahidul%20Islam%20(Zisan)&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=IT%20Manager%20%7C%20Backend%20%26%20Full-Stack%20Engineer&descSize=16&descAlignY=55&animation=fadeIn" alt="Header banner" />
+  <img src="./assets/header.svg" alt="Header banner" width="100%" />
 </div>
 
 <br/>
@@ -39,10 +39,10 @@ Right now I lead **Booklink**’s technology — Clinical OS (NestJS · Prisma �
 
 ---
 
-### 🏆 GitHub Trophies
+### 🧩 Skills showcase
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Zis-an&theme=tokyonight&no-frame=true&no-bg=false&column=7&margin-w=8&margin-h=8" alt="GitHub trophies" />
+  <img src="https://skillicons.dev/icons?i=php,ts,js,dart,laravel,nestjs,react,flutter,electron,postgres,mysql,redis,docker,githubactions,linux&perline=8" alt="Skills showcase" />
 </p>
 
 ---
@@ -56,10 +56,6 @@ Right now I lead **Booklink**’s technology — Clinical OS (NestJS · Prisma �
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zis-an&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Zis-an&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />
 </p>
 
 ---
@@ -139,11 +135,11 @@ Right now I lead **Booklink**’s technology — Clinical OS (NestJS · Prisma �
 ---
 
 <div align="center">
-  <img src="https://quote-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random developer quote" />
+  <img src="./assets/quote.svg" alt="Developer quote" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" alt="Footer wave" />
+  <img src="./assets/footer.svg" alt="Footer wave" width="100%" />
 </div>
