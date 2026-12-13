@@ -50,12 +50,25 @@ Right now I lead **Booklink**’s technology — Clinical OS (NestJS · Prisma �
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Zis-an&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=Zis-an&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <a href="https://github.com/Zis-an">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Zis-an&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&cache_seconds=86400" alt="GitHub stats" />
+  </a>
+  <a href="https://github.com/Zis-an">
+    <img height="165" src="https://streak-stats.demolab.com?user=Zis-an&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="GitHub streak" />
+  </a>
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zis-an&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zis-an&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=86400" alt="Top languages" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Zis-an/prescription-software">
+    <img height="120" src="https://github-readme-stats.vercel.app/api/pin/?username=Zis-an&repo=prescription-software&theme=tokyonight&hide_border=true" alt="prescription-software" />
+  </a>
+  <a href="https://github.com/Zis-an/oboshor-board">
+    <img height="120" src="https://github-readme-stats.vercel.app/api/pin/?username=Zis-an&repo=oboshor-board&theme=tokyonight&hide_border=true" alt="oboshor-board" />
+  </a>
 </p>
 
 ---
