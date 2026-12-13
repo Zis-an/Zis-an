@@ -3,7 +3,7 @@
   ============================================================ -->
 
 <div align="center">
-  <img src="./assets/header.svg" alt="Header banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/Zis-an/Zis-an/main/assets/header.png" alt="Header banner" width="100%" />
 </div>
 
 <br/>
@@ -148,11 +148,11 @@ Right now I lead **Booklink**’s technology — Clinical OS (NestJS · Prisma �
 ---
 
 <div align="center">
-  <img src="./assets/quote.svg" alt="Developer quote" />
+  <img src="https://raw.githubusercontent.com/Zis-an/Zis-an/main/assets/quote.svg" alt="Developer quote" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/footer.svg" alt="Footer wave" width="100%" />
+  <img src="https://raw.githubusercontent.com/Zis-an/Zis-an/main/assets/footer.png" alt="Footer wave" width="100%" />
 </div>
