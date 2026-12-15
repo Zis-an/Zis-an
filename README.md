@@ -3,7 +3,7 @@
   ============================================================ -->
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Zis-an/Zis-an/main/assets/header.png?v=fullstack-1" alt="Header banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/Zis-an/Zis-an/main/assets/header-fullstack.png" alt="Header banner" width="100%" />
 </div>
 
 <br/>
