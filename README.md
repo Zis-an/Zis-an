@@ -23,7 +23,7 @@
 
 ### 👋 About me
 
-I'm an **IT Manager** and product engineer based in **Dhaka, Bangladesh**, with **4+ years** shipping production systems for government and enterprise clients.
+I'm a **Full Stack Developer** based in **Dhaka, Bangladesh**, with **4+ years** shipping production systems for government and enterprise clients.
 
 Right now I lead **Booklink**’s technology — Clinical OS (NestJS · Prisma · PostgreSQL · Electron), LinkStore, NexProfile, and Cloudways-hosted healthcare/pharma apps. Before that I owned Solvers’ **MPO Teacher Transfer** platform for DTE and extended **Industrial Police IPAS** with a Flutter field app.
 
